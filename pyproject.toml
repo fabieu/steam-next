@@ -13,7 +13,7 @@ maintainers = [
 ]
 keywords = ["valve", "steam", "steamid", "api", "webapi", "steamcommunity"]
 dependencies = [
-    "pycryptodomex (>=3.24.1,<4.0)",
+    "pycryptodomex (>=3.24.2,<4.0)",
     "requests (>=2.34.2,<3.0)",
     "vdf (>=3.4.0,<4.0)",
     "cachetools (>=6.2.6,<7.0)",
@@ -33,7 +33,7 @@ docs = [
 
 [dependency-groups]
 dev = [
-    "PyYAML (>=6.0.3,<7.0)",
+    "PyYAML (>=6.0.4,<7.0)",
     "vcrpy (>=8.5.0,<9.0)",
     "mock (>=5.2.0, <6.0)",
     "pytest-cov (>=7.1.0,<8.0)",
