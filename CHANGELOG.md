@@ -1,5 +1,12 @@
 # Changelog
 
+## [3.0.2](https://github.com/fabieu/steam-next/compare/3.0.1...3.0.2) (2026-12-02)
+
+
+### Dependencies
+
+* bump the minor-updates group with 2 updates ([#43](https://github.com/fabieu/steam-next/issues/43)) ([89d4329](https://github.com/fabieu/steam-next/commit/89d4329e007158f67b43c9f719a13b87bfb57674))
+
 ## [3.0.1](https://github.com/fabieu/steam-next/compare/3.0.0...3.0.1) (2026-11-01)
 
 
