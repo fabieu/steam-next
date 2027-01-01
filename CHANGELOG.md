@@ -1,5 +1,14 @@
 # Changelog
 
+## [3.0.2](https://github.com/fabieu/steam-next/compare/3.0.1...3.0.2) (2027-01-01)
+
+
+### Dependencies
+
+* bump googleapis/release-please-action from 5.0.0 to 5.0.4 in the gh-actions-dependencies group ([#45](https://github.com/fabieu/steam-next/issues/45)) ([710a7ab](https://github.com/fabieu/steam-next/commit/710a7abc729ccbfc896b8d7b72cebc1448074657))
+* bump the minor-updates group with 2 updates ([#43](https://github.com/fabieu/steam-next/issues/43)) ([89d4329](https://github.com/fabieu/steam-next/commit/89d4329e007158f67b43c9f719a13b87bfb57674))
+* bump the minor-updates group with 2 updates ([#46](https://github.com/fabieu/steam-next/issues/46)) ([1204904](https://github.com/fabieu/steam-next/commit/1204904fb0af725a4f46ef9d28b5b957bdc97725))
+
 ## [3.0.1](https://github.com/fabieu/steam-next/compare/3.0.0...3.0.1) (2026-11-01)
 
 
